@@ -1,0 +1,22 @@
+Time = 0 ns   | Reset = 1 | CLK_IN = 0 | CLK_OUT = 0 | Counter = 0
+Time = 5 ns   | Reset = 1 | CLK_IN = 1 | CLK_OUT = 0 | Counter = 0
+Time = 10 ns  | Reset = 1 | CLK_IN = 0 | CLK_OUT = 0 | Counter = 0
+Time = 15 ns  | Reset = 1 | CLK_IN = 1 | CLK_OUT = 0 | Counter = 0
+
+Time = 20 ns  | Reset = 0 | CLK_IN = 0 | CLK_OUT = 0 | Counter = 0
+Time = 25 ns  | Reset = 0 | CLK_IN = 1 | CLK_OUT = 0 | Counter = 1
+Time = 35 ns  | Reset = 0 | CLK_IN = 1 | CLK_OUT = 0 | Counter = 2
+Time = 45 ns  | Reset = 0 | CLK_IN = 1 | CLK_OUT = 0 | Counter = 3
+Time = 55 ns  | Reset = 0 | CLK_IN = 1 | CLK_OUT = 1 | Counter = 0
+
+Time = 65 ns  | Reset = 0 | CLK_IN = 1 | CLK_OUT = 1 | Counter = 1
+Time = 75 ns  | Reset = 0 | CLK_IN = 1 | CLK_OUT = 1 | Counter = 2
+Time = 85 ns  | Reset = 0 | CLK_IN = 1 | CLK_OUT = 1 | Counter = 3
+Time = 95 ns  | Reset = 0 | CLK_IN = 1 | CLK_OUT = 1 | Counter = 4
+Time = 105 ns | Reset = 0 | CLK_IN = 1 | CLK_OUT = 0 | Counter = 0
+
+Time = 115 ns | Reset = 0 | CLK_IN = 1 | CLK_OUT = 0 | Counter = 1
+Time = 125 ns | Reset = 0 | CLK_IN = 1 | CLK_OUT = 0 | Counter = 2
+Time = 135 ns | Reset = 0 | CLK_IN = 1 | CLK_OUT = 0 | Counter = 3
+Time = 145 ns | Reset = 0 | CLK_IN = 1 | CLK_OUT = 0 | Counter = 4
+Time = 155 ns | Reset = 0 | CLK_IN = 1 | CLK_OUT = 1 | Counter = 0
